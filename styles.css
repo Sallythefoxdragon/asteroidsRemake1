@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: white;
+  background: black;
+  background-color: black;
+}
+
+#container {
+  max-width: 1400px;
+  margin: auto;
+}
+
+#my-canvas{
+  background: #000;
+  border: 1px solid #fff;
+}
